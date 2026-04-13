@@ -1,14 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Inicio diseño del header */
+
 .logo {
-    max-width: 70px;
+    max-width: 100px;
     height: auto;
 }
 
 header {
+    /* Inicio fondo del header */
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    /* Fin fondo del header */
+
     display: flex;
     position: relative;
     flex-wrap: nowrap;
     justify-content: space-around;
 }
+
+/* Diseño del botón */
+header button {
+    margin-bottom: 25px;
+    padding: 12px 30px;
+    background-color: rgb(47, 47, 212);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+/* Animación al pasar por encima el mouse */
+header button:hover {
+    background-color: #1a1ab1;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(47, 47, 212, 0.4);
+}
+
+/* Fin diseño del header */
+
+/* Inicio diseño del navbar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav a {
+    text-decoration: none;
+    background-color: rgb(47, 47, 212);
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgb(0, 0, 255);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+nav a:active {
+    transform: scale(0.95);
+}
+
+/* Fin diseño del navbar */
+
+/* Inicio contenido principal */
 
 .contenido-principal {
     display: flex;
@@ -16,6 +89,403 @@ header {
     gap: 25px;
 }
 
-/* .portada {
+/* Inicio diseño de portada */
 
-} */
+.portada {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    min-height: 80vh;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+.img-portada {
+    max-width: 370px;
+}
+
+.img-portada img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+.texto-principal {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    position: relative;
+    padding-left: 20px;
+}
+
+.texto-principal::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    background-color: #ccc;
+}
+
+.texto-principal h2 {
+    max-width: 500px;
+    font-size: clamp(32px, 5vw, 60px);
+    line-height: 1.1;
+}
+
+.texto-principal button {
+    margin-bottom: 25px;
+    padding: 12px 30px;
+    background-color: rgb(47, 47, 212);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.texto-principal button:hover {
+    background-color: #1a1ab1;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(47, 47, 212, 0.4);
+}
+
+/* Fin diseño de portada */
+
+/* Inicio diseño de servicios */
+
+.servicios {
+    background: white;
+    border-radius: 12px;
+    padding: 40px 20px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 1400px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.servicios h3 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 2rem;
+    color: #333;
+}
+
+.tarjeta-servicio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.tarjeta-servicio article {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid #eee;
+}
+
+.tarjeta-servicio article:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.tarjeta-servicio article img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+.tarjeta-servicio p {
+    font-weight: bold;
+    font-size: 1.15rem;
+    color: #222;
+    margin: 20px 15px 8px 15px;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.tarjeta-servicio span {
+    display: block;
+    font-size: 0.95rem;
+    color: rgb(47, 47, 212);
+    font-weight: 600;
+    margin: 0 15px 25px 15px;
+    text-align: center;
+}
+
+/* Fin diseño de servicios */
+
+/* Inicio diseño team */
+
+.contenedor-team {
+    background-color: white;
+    max-width: 1100px;
+    width: 90%;
+    margin: 60px auto;
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.contenedor-team h3 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #222;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.team {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.team article {
+    background-color: #fcfcfc;
+    border: 1px solid #f0f0f0;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.team article:hover {
+    transform: translateY(-10px);
+    background-color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.team img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.team h4 {
+    margin: 20px 10px 5px 10px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.team span {
+    color: rgb(47, 47, 212);
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.team p {
+    padding: 0 20px 20px 20px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #666;
+    flex-grow: 1;
+}
+
+.team button {
+    margin-bottom: 25px;
+    padding: 12px 30px;
+    background-color: rgb(47, 47, 212);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.team button:hover {
+    background-color: #1a1ab1;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(47, 47, 212, 0.4);
+}
+
+/* Fin diseño team */
+
+/* Inicio diseño formulario contacto */
+
+.form-contacto {
+    background-color: white;
+    max-width: 900px;
+    width: 90%;
+    margin: 60px auto;
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.form-contacto > span {
+    display: block;
+    color: rgb(47, 47, 212);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.form-contacto h3 {
+    font-size: 1.8rem;
+    color: #222;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+}
+
+.form-contacto form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    text-align: left;
+}
+
+.form-contacto label[for="mensaje"],
+.form-contacto textarea,
+.form-contacto input[type="checkbox"],
+.form-contacto label[for="terminos-condiciones"],
+.form-contacto button {
+    grid-column: span 2;
+}
+
+.form-contacto label {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.form-contacto input[type="text"],
+.form-contacto input[type="email"],
+.form-contacto input[type="date"],
+.form-contacto textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-contacto input:focus,
+.form-contacto textarea:focus {
+    outline: none;
+    border-color: rgb(47, 47, 212);
+    background-color: white;
+    box-shadow: 0 0 8px rgba(47, 47, 212, 0.15);
+}
+
+.form-contacto textarea {
+    min-height: 120px;
+    max-height: 300px;
+    min-width: 100%;
+    max-width: 100%;
+    resize: vertical;
+}
+
+.checkbox-group {
+    grid-column: span 2;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.form-contacto input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.form-contacto button {
+    justify-self: center;
+    margin-top: 20px;
+    width: auto;
+    min-width: 250px;
+    background-color: rgb(47, 47, 212);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.form-contacto button:hover {
+    background-color: #1a1ab1;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(47, 47, 212, 0.4);
+}
+
+/* Fin diseño formulario contacto */
+
+/* Inicio diseño footer */
+
+footer {
+    background-color: white;
+    padding: 40px 20px;
+    margin-top: 60px;
+    text-align: center;
+    border-top: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+footer h4 {
+    margin: 0;
+    color: #222;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: relative;
+}
+
+footer h4::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background-color: rgb(47, 47, 212);
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+footer span {
+    color: #888;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+/* Fin diseño footer */
+
+/* Fin contenido principal */
