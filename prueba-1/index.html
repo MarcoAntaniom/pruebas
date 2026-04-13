@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba 1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <img src="/img/terminal.png" alt="Logo terminal" class="logo">
+        <h1>OSORNO COMPUTADORES</h1>
+        <button type="button">REGISTRARME</button>
+    </header>
+
+    <hr>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="#nuestros-servicios">Nuestros servicios</a>
+        <a href="nuestro-team">Nuestro Equipo</a>
+        <a href="contacto">Contacto</a>
+    </nav>
+
+    <hr>
+    
+    <!-- Main -->
+    <main>
+        <!-- Inicio div: contenido principal -->
+        <div class="contenido-principal">
+            <!-- Inicio sección de portada -->
+            <section class="portada">
+                <article>
+                    <img src="/img/PRINCIPAL.png" alt="Imagen Principal">
+                    <h2>soluciones, reparaciones y armado de equipos</h2>
+                    <p>
+                        Ofrecemos una amplia variedad de servicios y <br> 
+                        productos para los aficionados a la computación. <br>
+                        Con más de 10 años de experiencia en el rubro, <br> 
+                        somos la mejor opción técnica en la región.
+                    </p>
+
+                    <button type="button">SOLICITAR CONTACTO</button>
+                </article>
+            </section>
+            <!-- Fin sección portada -->
+
+            <!-- Inicio sección de servicios -->
+            <h3>NUESTROS SERVICIOS</h3>
+            <section id="nuestros-servicios" class="servicios">
+                <!-- FORMATEOS -->
+                <article>
+                    <img src="/img/FORMATEO.jpg" alt="Formateos de PCs">
+                    <p>FORMATEO Y SO</p>
+                    <span>DESDE $25.000</span>
+                </article>
+
+                <!-- ARMADO DE COMPUTADORES -->
+                <article>
+                    <img src="/img/ARMADO.webp" alt="Armados de PCs">
+                    <p>ARMADO DE COMPUTADORES</p>
+                    <span>DESDE $70.000</span>
+                </article>
+
+                <!-- CAMBIO DE PANTALLA -->
+                <article>
+                    <img src="/img/CAMBIO_PANTALLA.png" alt="Cambios de pantalla de PCs">
+                    <p>CAMBIO DE PANTALLA</p>
+                    <span>DESDE $48.000</span>
+                </article>
+
+                <!-- RECUPERACIÓN DE DATOS -->
+                <article>
+                    <img src="/img/RECUPERACION.jpg" alt="Recuperación de datos">
+                    <p>RECUPERACIÓN DE DATOS</p>
+                    <span>DESDE $26.000</span>
+                </article>
+
+                <!-- INSTALACIÓN DE SOFTWARE -->
+                <article>
+                    <img src="/img/INSTALACION_DE_SW.jpg" alt="Instalación de Software">
+                    <p>INSTALACIÓN DE SOFTWARE</p>
+                    <span>DESDE $10.000</span>
+                </article>
+
+                <!-- SOPORTE REMOTO -->
+                <article>
+                    <img src="/img/SOPORTE_REMOTO.png" alt="Soporte remoto">
+                    <p>SOPORTE REMOTO</p>
+                    <span>$10.000 / cada 15 min.</span>
+                </article>
+            </section>
+            <!-- Fin sección de servicios -->
+            
+            <!-- Inicio sección de team -->
+            <h3>NUESTRO TEAM</h3>
+            <hr>
+            <section id="nuestro-team" class="team">
+                <!-- Especialista en Informatica -->
+                <article>
+                    <h4>ANA LISA FUENTES</h4>
+                    <span>SOFTWARE</span>
+
+                    <img src="/img/ANALISA.png" alt="Especialista en informatica">
+                    <p>
+                        Técnico en informatica especializada en el software, instalación de programas, <br>
+                        errores funcionamiento, actualización y activación de software de terceros, <br> 
+                        recuperación de datos de discos dañados.
+                    </p>
+
+                    <button type="button">CONTACTAR</button>
+                </article>
+                
+                <!-- Especialista en Hardware -->
+                 <article>
+                    <h4>ARMANDO TORRES</h4>
+                    <span>HARDWARE</span>
+
+                    <img src="/img/ARMANDOTORRES.jpg" alt="Especialista en hardware">
+                    <p>
+                        Tecnico en informatica, especializado en el armado de equipos nuevos, <br> 
+                        desarmado y mantenimiento de equipos, cambio de piezas, limpieza profunda <br> 
+                        de software, revisión electrica de los componentes.
+                    </p>
+
+                    <button type="button">CONTACTAR</button>
+                 </article>
+            </section>
+
+            <!-- Inicio sección de contacto -->
+            <h3>CONTACTO</h3>
+            <hr>
+            <section id="contacto" class="form-contacto">
+                <span>CONTACTANOS</span>
+                <h3>CUENTANOS, ¿QUE NECESITAS HOY?</h3>
+                <form action="post">
+                    <label for="nombre-completo">NOMBRE COMPLETO</label>
+                    <input name="nombre-completo" type="text" placeholder="ENTER NAME...">
+
+                    <label for="correo">CORREO</label>
+                    <input type="email" name="correo" id="correo" placeholder="EMAIL@DOMAIN.COM">
+
+                    <label for="asunto">ASUNTO</label>
+                    <input type="text" placeholder="SUBJECT LINE...">
+
+                    <label for="fecha">FECHA</label>
+                    <input type="date" name="fecha" id="fecha">
+
+                    <label for="mensaje">MENSAJE</label>
+                    <textarea name="mensaje" id="mensaje" placeholder="DESCRIBE YOUR REQUEST IN DETAIL...">
+                    </textarea>
+
+                    <input type="checkbox" name="terminos-condiciones" id="terminos-condiciones">
+                    <label for="terminos-condiciones">acepto recibir información de promociones y noticias de nuestra empresa</label>
+
+                    <button type="submit">ENVIAR CORREO</button>
+                </form>
+            </section>
+        </div>
+        <!-- Fin div: contenido principal -->
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h4>OSORNO COMPUTADORES</h4>
+        <span>© 2026 OSORNO COMPUTADORES - Marco Milanca</span>
+    </footer>
+</body>
+</html>
